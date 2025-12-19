@@ -10,6 +10,7 @@ async function bootstrap() {
   .setDescription('The API description')
   .setVersion('1.0')
   .build();
+  app.enableCors();
   const documentFactory = () => SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api', app, documentFactory);
   
